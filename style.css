@@ -1,0 +1,15 @@
+:root { color-scheme: dark; --bg: #0b0b12; --fg: #e8e8f2; --muted: #a0a0b8; --accent: #b46bff; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 520px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 4px; letter-spacing: .08em; }
+h2 { margin: 28px 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.hint { color: var(--muted); margin-top: 0; }
+button, .file, select { background: #1a1a28; color: var(--fg); border: 1px solid #34344a; border-radius: 8px; padding: 10px 14px; font: inherit; cursor: pointer; }
+button:hover, .file:hover { border-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+label { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 10px 0; }
+input[type=range] { width: 55%; accent-color: var(--accent); }
+#msg { min-height: 1.5em; color: #ffb3b3; }
+#preview { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; background: #000; display: block; }
+kbd { background: #1a1a28; border: 1px solid #34344a; border-radius: 4px; padding: 0 5px; }

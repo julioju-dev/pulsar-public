@@ -1,0 +1,12 @@
+# À copier dans ~/proxy/sites/pulsar.caddy sur le VPS, une fois le DNS (A « pulsar » → IP du VPS) en place, puis :
+#   cd ~/proxy && docker compose exec caddy caddy reload --config /etc/caddy/Caddyfile
+# HTTPS obligatoire : le navigateur n'autorise le micro que sur une origine sécurisée.
+pulsar.julioju.com {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		Cache-Control "no-cache"
+		-Server
+	}
+	reverse_proxy pulsar-web:80
+}

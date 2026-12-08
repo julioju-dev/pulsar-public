@@ -1,0 +1,21 @@
+# Pulsar sur le VPS : site statique servi par nginx, réseau Docker « web » du Caddy partagé (~/proxy).
+# Aucun port publié ; seuls les fichiers du site sont montés, en lecture seule.
+name: pulsar
+
+services:
+  web:
+    image: nginx:alpine
+    container_name: pulsar-web
+    restart: unless-stopped
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+    expose:
+      - '80'
+    networks: [web]
+    mem_limit: 64m
+    cpus: 0.25
+    security_opt: [no-new-privileges:true]
+
+networks:
+  web:
+    external: true
