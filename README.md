@@ -44,7 +44,7 @@ L'audio est traité **entièrement dans ton navigateur**. Le code n'envoie ni le
 ## Lancer en local
 
 ```bash
-git clone https://github.com/juliojuuuuu/pulsar-public.git
+git clone https://github.com/julioju-dev/pulsar-public.git
 cd pulsar-public
 python -m http.server 8080
 ```
